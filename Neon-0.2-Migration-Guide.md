@@ -1,5 +1,3 @@
-# Neon 0.2 Migration Guide
-
 Neon 0.2 makes some backwards-incompatible changes, in order to get us closer to an API that we feel comfortable stabilizing on for 1.0. **We don’t intend to make many such incompatible changes**, although this will most likely not be the last before we reach 1.0. In the meantime, **this migration guide should provide all the information you need to upgrade a project from the Neon 0.1.x series to Neon 0.2**.
 
 # Major changes
