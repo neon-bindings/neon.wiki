@@ -17,7 +17,7 @@ These are the steps for publishing a new release of Neon:
 
 <details><summary>Commit, push, and release on GitHub</summary>
 
-  - Run `./dev/commit.sh`
+  - Run `./dev/commit.sh dherman`
   - Input personal access token when prompted</details>
 
 <details><summary>Publish</summary>
