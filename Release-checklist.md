@@ -33,5 +33,5 @@ The following should be performed _prior_ to the full release.
    1. Change the `default` feature flag to `napi-runtime`
    1. Remove `docs-only` from the `docs.rs` feature flags
 1. Update the `neon` version number in each of the `test/*/native/Cargo.toml` files
-1. `cargo publish --no-verify` to publish with unstaged files
+1. `cargo publish --no-verify --allow-dirty` to publish with unstaged files
 1. Reset changes with `git checkout --hard`
