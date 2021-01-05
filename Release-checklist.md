@@ -32,6 +32,6 @@ The following should be performed _prior_ to the full release.
    1. append `-napi` to the release number: `a.b.c-napi`.
    1. Change the `default` feature flag to `napi-experimental`
    1. Remove `[workspace]` section
-   1. Change `docs.rs` features to `features = ["docs-only", "event-queue-api", "proc-macros", "try-catch-api"]`
+   1. Change `docs.rs` features to `features = ["docs-only", "napi-experimental", "event-queue-api", "proc-macros", "try-catch-api"]`
 1. `cargo publish --no-verify --allow-dirty` to publish with unstaged files
 1. Reset changes with `git checkout --hard`
