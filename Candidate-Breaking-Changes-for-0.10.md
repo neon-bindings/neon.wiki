@@ -13,4 +13,4 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 These changes can probably be done with aliasing to avoid backwards incompatibility
 
 - Rename `downcast_or_throw()`
-- Keep `cx.global()` as-is and make `Context` implement `Object`
+- Keep `cx.global()` as-is and add `cx.get::<JsFunction>("Array")?`
