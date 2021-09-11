@@ -1,0 +1,15 @@
+# Candidate Breaking Changes for 0.10
+
+This is a list of candidate breaking changes for 0.10. **We will not necessarily go through with all of them!** We're building a master list here so we can prioritize and decide which changes are worth it and which ones aren't worth the disruption.
+
+- [New Borrow API](https://github.com/neon-bindings/rfcs/pull/44)
+- [No default backend](https://github.com/neon-bindings/neon/issues/786)
+- Make `Object::get()` return type generic to eliminate need for casts
+- Align `argument_opt()` signature with `argument()` signature
+- Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`
+
+# Soft Changes for 0.10
+
+These changes can probably be done with aliasing to avoid backwards incompatibility
+
+- Rename `downcast_or_throw()`
