@@ -4,7 +4,7 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 
 - [New Borrow API](https://github.com/neon-bindings/rfcs/pull/44)
 - [No default backend](https://github.com/neon-bindings/neon/issues/786)
-- Make `Object::get()` return type generic to eliminate need for casts
+- Make `Object::get()` and `JsFunction::call()` return generic type to eliminate need for casts
 - Align `argument_opt()` signature with `argument()` signature
 - Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`
 - Eliminate panics based on throwing state by having (nearly) all APIs return a `Result`
