@@ -2,6 +2,7 @@
 
 This is a list of candidate breaking changes for 0.10. **We will not necessarily go through with all of them!** We're building a master list here so we can prioritize and decide which changes are worth it and which ones aren't worth the disruption.
 
+- Add a private field to `Throw` so that it can't be constructed by users
 - [New Borrow API](https://github.com/neon-bindings/rfcs/pull/44)
 - [No default backend](https://github.com/neon-bindings/neon/issues/786)
 - Make `Object::get()` and `JsFunction::call()` return generic type to eliminate need for casts
