@@ -8,6 +8,7 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 - [ ] [New Borrow API](https://github.com/neon-bindings/rfcs/pull/44)
 - [ ] Make `Object::get()` and `JsFunction::call()` return generic type to eliminate need for casts
 - [ ] Create functions from closures
+- [ ] Drop the type argument from `JsFunction`
 
 ## Lower priority
 
