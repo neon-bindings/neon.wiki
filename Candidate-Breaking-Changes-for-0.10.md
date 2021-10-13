@@ -7,13 +7,13 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 - Add a private field to `Throw` so that it can't be constructed by users
 - [New Borrow API](https://github.com/neon-bindings/rfcs/pull/44)
 - Make `Object::get()` and `JsFunction::call()` return generic type to eliminate need for casts
-- Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`
 - Eliminate panics based on throwing state by having (nearly) all APIs return a `Result`
 - Eliminate the `Context` trait and make it just a struct, passing `Arguments` as a second parameter to Neon functions
 
 ## Lower priority
 
 - Align `argument_opt()` signature with `argument()` signature
+- Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`
 
 # Soft Changes for 0.10
 
