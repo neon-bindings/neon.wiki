@@ -7,6 +7,7 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 - [ ] Add a private field to `Throw` so that it can't be constructed by users
 - [ ] [New Borrow API](https://github.com/neon-bindings/rfcs/pull/44)
 - [ ] Make `Object::get()` and `JsFunction::call()` return generic type to eliminate need for casts
+- [ ] Create functions from closures
 
 ## Lower priority
 
@@ -19,7 +20,7 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 
 These changes can probably be done with aliasing to avoid backwards incompatibility
 
-- Rename `downcast_or_throw()`
+- Rename `downcast_or_throw()` <== let's try to avoid needing to do this, thanks to implicit downcasting in more contexts
 - ~Keep `cx.global()` as-is and add `cx.get::<JsFunction>("Array")?`~ <== rejected: "context" suggests getting from local context, i.e. `this`
 
 # Pushing to 0.11
