@@ -5,7 +5,7 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 ## High priority
 
 - [ ] [Add a private field to `Throw` so that it can't be constructed by users](https://github.com/neon-bindings/neon/pull/797)
-- [ ] [New Borrow API](https://github.com/neon-bindings/rfcs/pull/44)
+- [ ] [New Borrow API](https://github.com/neon-bindings/neon/pull/780)
 - [ ] [Create functions from closures](https://github.com/neon-bindings/neon/pull/811)
 - [ ] [Make `Object::get()` return generic type to eliminate need for casts](https://github.com/neon-bindings/neon/pull/795)
 - [ ] Make `JsFunction::call()` return generic type to eliminate need for casts
