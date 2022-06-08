@@ -11,6 +11,7 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 - [ ] [Make `Object::get()` return generic type to eliminate need for casts](https://github.com/neon-bindings/neon/pull/795)
 - [ ] [Make `JsFunction::call()` return generic type to eliminate need for casts](https://github.com/neon-bindings/neon/pull/817)
 - [ ] Drop the type argument from `JsFunction`
+- [ ] Remove `JsResultExt`; it's redundant with `ResultExt`
 
 ## Lower priority
 
