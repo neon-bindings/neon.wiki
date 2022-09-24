@@ -8,5 +8,5 @@
 - missing Node-API functionality
   * BigInt
   * Detaching `ArrayBuffer`s
-  * Object freezing, sealing
+  * Object operations (define own property, freeze, seal, etc)
   * `DataView`
