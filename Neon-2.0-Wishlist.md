@@ -6,7 +6,7 @@
     - allow custom constructor and method definitions in Rust
     - auto-generation of TypeScript `.d.ts` files
 - missing Node-API functionality
-  * BigInt
+  * `BigInt`
   * Detaching `ArrayBuffer`s
   * Object operations (define own property, freeze, seal, etc)
   * `DataView`
