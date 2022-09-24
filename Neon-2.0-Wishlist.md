@@ -5,3 +5,8 @@
     - automatic generation of common boilerplate
     - allow custom constructor and method definitions in Rust
     - auto-generation of TypeScript `.d.ts` files
+- missing Node-API functionality
+  * BigInt
+  * Detaching `ArrayBuffer`s
+  * Object freezing, sealing
+  * `DataView`
