@@ -11,5 +11,5 @@
   * Object operations (define own property, freeze, seal, etc)
   * `DataView`
 - lifetimes on values
-  * make it so handle is unnecessary
+  * make it so `Handle`  is unnecessary and can be deprecated
   * if possible, with some sort of compatibility shim
