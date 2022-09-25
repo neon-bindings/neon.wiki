@@ -10,3 +10,6 @@
   * Detaching `ArrayBuffer`s
   * Object operations (define own property, freeze, seal, etc)
   * `DataView`
+- lifetimes on values
+  * make it so handle is unnecessary
+  * if possible, with some sort of compatibility shim
