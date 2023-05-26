@@ -17,7 +17,7 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 
 - Align `argument_opt()` signature with `argument()` signature
 - Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`
-- Eliminate panics based on throwing state by having (nearly) all APIs return a `Result`
+- ~Eliminate panics based on throwing state by having (nearly) all APIs return a `Result`~
 - Eliminate the `Context` trait and make it just a struct, passing `Arguments` as a second parameter to Neon functions
 
 # Soft Changes for 0.10
