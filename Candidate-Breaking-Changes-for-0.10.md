@@ -13,7 +13,7 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 - [ ] Drop the type argument from `JsFunction`
 - [x] Remove `JsResultExt`; it's redundant with `ResultExt`
 - [ ] Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`
-- [ ] Collapse all `Context` types except `ModuleContext` and `FunctionContext`
+- [ ] ~Collapse all `Context` types except `ModuleContext` and `FunctionContext`~ <== rejected: we'll try to make new back-compat frontends for everything when we create the `Env` struct post-1.0
 
 ## Lower priority
 
