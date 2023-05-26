@@ -17,7 +17,7 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 
 ## Lower priority
 
-- Align `argument_opt()` signature with `argument()` signature
+- ~Align `argument_opt()` signature with `argument()` signature~ <== rejected: better forward-looking approach is Serde arg parsing
 - ~Eliminate panics based on throwing state by having (nearly) all APIs return a `Result`~
 - ~Eliminate the `Context` trait and make it just a struct, passing `Arguments` as a second parameter to Neon functions~
 
