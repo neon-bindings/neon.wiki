@@ -4,14 +4,14 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 
 ## High priority
 
-- [ ] [Add a private field to `Throw` so that it can't be constructed by users](https://github.com/neon-bindings/neon/pull/797)
-- [ ] [New Borrow API](https://github.com/neon-bindings/neon/pull/780)
-- [ ] [Create functions from closures](https://github.com/neon-bindings/neon/pull/811)
+- [x] [Add a private field to `Throw` so that it can't be constructed by users](https://github.com/neon-bindings/neon/pull/797)
+- [x] [New Borrow API](https://github.com/neon-bindings/neon/pull/780)
+- [x] [Create functions from closures](https://github.com/neon-bindings/neon/pull/811)
 - [ ] Replace non-`usize` size/index arguments with `usize`
-- [ ] [Make `Object::get()` return generic type to eliminate need for casts](https://github.com/neon-bindings/neon/pull/795)
-- [ ] [Make `JsFunction::call()` return generic type to eliminate need for casts](https://github.com/neon-bindings/neon/pull/817)
+- [x] [Make `Object::get()` return generic type to eliminate need for casts](https://github.com/neon-bindings/neon/pull/795)
+- [x] [Make `JsFunction::call()` return generic type to eliminate need for casts](https://github.com/neon-bindings/neon/pull/817)
 - [ ] Drop the type argument from `JsFunction`
-- [ ] Remove `JsResultExt`; it's redundant with `ResultExt`
+- [x] Remove `JsResultExt`; it's redundant with `ResultExt`
 
 ## Lower priority
 
