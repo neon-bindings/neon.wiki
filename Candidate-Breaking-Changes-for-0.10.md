@@ -12,13 +12,14 @@ This is a list of candidate breaking changes for 0.10. **We will not necessarily
 - [x] [Make `JsFunction::call()` return generic type to eliminate need for casts](https://github.com/neon-bindings/neon/pull/817)
 - [ ] Drop the type argument from `JsFunction`
 - [x] Remove `JsResultExt`; it's redundant with `ResultExt`
+- [ ] Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`
+- [ ] Collapse all `Context` types except `ModuleContext` and `FunctionContext`
 
 ## Lower priority
 
 - Align `argument_opt()` signature with `argument()` signature
-- Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`
 - ~Eliminate panics based on throwing state by having (nearly) all APIs return a `Result`~
-- Eliminate the `Context` trait and make it just a struct, passing `Arguments` as a second parameter to Neon functions
+- ~Eliminate the `Context` trait and make it just a struct, passing `Arguments` as a second parameter to Neon functions~
 
 # Soft Changes for 0.10
 
