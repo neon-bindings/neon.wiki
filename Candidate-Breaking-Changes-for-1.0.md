@@ -17,7 +17,7 @@ This is a list of candidate breaking changes for 1.0. **We will not necessarily 
 - ~Keep `cx.global()` as-is and add `cx.get::<JsFunction>("Array")?`~ <== rejected: "context" suggests getting from local context, i.e. `this`
 - ~Collapse all `Context` types except `ModuleContext` and `FunctionContext`~ <== rejected: we'll try to make new back-compat frontends for everything when we create the `Env` struct post-1.0
 
-# Done
+## Done
 
 - [x] [Add a private field to `Throw` so that it can't be constructed by users](https://github.com/neon-bindings/neon/pull/797)
 - [x] [New Borrow API](https://github.com/neon-bindings/neon/pull/780)
