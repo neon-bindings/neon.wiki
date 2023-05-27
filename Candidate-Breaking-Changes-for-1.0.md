@@ -2,7 +2,7 @@
 
 This is a list of candidate breaking changes for 1.0. **We will not necessarily go through with all of them!** We're building a master list here so we can prioritize and decide which changes are worth it and which ones aren't worth the disruption.
 
-## High priority
+## Open
 
 - [ ] Replace non-`usize` size/index arguments with `usize`
 - [ ] Drop the type argument from `JsFunction`
