@@ -5,7 +5,7 @@ This is a list of candidate breaking changes for 1.0. **We will not necessarily 
 ## Open
 
 - [ ] [Replace non-`usize` size/index arguments with `usize`](https://github.com/neon-bindings/neon/pull/988)
-- [ ] Drop the type argument from `JsFunction`
+- [ ] [Drop the type argument from `JsFunction`](https://github.com/neon-bindings/neon/pull/989)
 - [ ] [Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`](https://github.com/neon-bindings/neon/pull/987)
 
 ## Rejected
