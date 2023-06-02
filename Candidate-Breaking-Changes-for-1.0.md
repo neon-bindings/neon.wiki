@@ -2,6 +2,10 @@
 
 This is a list of candidate breaking changes for 1.0. **We will not necessarily go through with all of them!** We're building a master list here so we can prioritize and decide which changes are worth it and which ones aren't worth the disruption.
 
+## Open
+
+- [ ] Generalize `export_function()` and `JsFunction::new()` to take an auto-destructuring trait (see #953)
+
 ## Rejected
 
 - ~Align `argument_opt()` signature with `argument()` signature~ <== rejected: better forward-looking approach is Serde arg parsing
