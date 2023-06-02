@@ -4,7 +4,7 @@ This is a list of candidate breaking changes for 1.0. **We will not necessarily 
 
 ## Open
 
-- [ ] Generalize `export_function()` and `JsFunction::new()` to take an auto-destructuring trait (see #953)
+- [ ] Generalize `export_function()` and `JsFunction::new()` to take an auto-destructuring trait (see [#953](https://github.com/neon-bindings/neon/pull/953))
 
 ## Rejected
 
