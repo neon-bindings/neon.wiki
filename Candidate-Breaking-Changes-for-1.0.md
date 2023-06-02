@@ -2,12 +2,6 @@
 
 This is a list of candidate breaking changes for 1.0. **We will not necessarily go through with all of them!** We're building a master list here so we can prioritize and decide which changes are worth it and which ones aren't worth the disruption.
 
-## Open
-
-- [ ] [Replace non-`usize` size/index arguments with `usize`](https://github.com/neon-bindings/neon/pull/988)
-- [ ] [Drop the type argument from `JsFunction`](https://github.com/neon-bindings/neon/pull/989)
-- [ ] [Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`](https://github.com/neon-bindings/neon/pull/987)
-
 ## Rejected
 
 - ~Align `argument_opt()` signature with `argument()` signature~ <== rejected: better forward-looking approach is Serde arg parsing
@@ -26,3 +20,6 @@ This is a list of candidate breaking changes for 1.0. **We will not necessarily 
 - [x] [Make `JsFunction::call()` return generic type to eliminate need for casts](https://github.com/neon-bindings/neon/pull/817)
 - [x] Remove `JsResultExt`; it's redundant with `ResultExt`
 - [x] [No default backend](https://github.com/neon-bindings/neon/issues/786)
+- [x] [Replace non-`usize` size/index arguments with `usize`](https://github.com/neon-bindings/neon/pull/988)
+- [x] [Drop the type argument from `JsFunction`](https://github.com/neon-bindings/neon/pull/989)
+- [x] [Rename `cx.global()` to `cx.global_object()` and add `cx.global::<JsFunction>("Array")`](https://github.com/neon-bindings/neon/pull/987)
